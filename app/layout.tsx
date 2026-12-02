@@ -2,8 +2,28 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "AI Solutions Consultant | 3D Portfolio",
-  description: "Next.js App Router and React Three Fiber 3D Experience",
+  title: "Taprobane Legacy | The Resplendent Isle — Interactive 3D Experience",
+  description:
+    "Explore Sri Lanka’s sacred heritage, untamed wildlife, and emerald highlands through an interactive 3D relief map, AI cinematic documentaries, and bespoke inbound travel curation.",
+  icons: {
+    icon: "/images/Logo.png",
+    apple: "/images/Logo.png",
+  },
+  openGraph: {
+    title: "Taprobane Legacy | The Resplendent Isle",
+    description:
+      "An interactive 3D journey through Sri Lanka’s 9 iconic regions, cultural heritage, and wildlife documentaries.",
+    siteName: "Taprobane Legacy",
+    images: [
+      {
+        url: "/images/Logo.png",
+        width: 800,
+        height: 800,
+        alt: "Taprobane Legacy Emblem",
+      },
+    ],
+    type: "website",
+  },
 };
 
 export const viewport: Viewport = {
