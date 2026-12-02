@@ -121,7 +121,7 @@ export const REGION_STORIES: Record<RegionStoryId, RegionStoryItem> = {
     name: "Sigiriya Rock Fortress",
     region: "Central Cultural Triangle",
     tagline: "An ancient sky palace rising above gardens and jungle.",
-    videoUrl: "/videos/regions/sigiriya.mp4",
+    videoUrl: "https://res.cloudinary.com/t3ktne8a/video/upload/v1796216520/sigiriya.mp4",
     thumbnail: "/images/gallery/heritage/Tea_plucker_1.jpg",
     galleryImages: [
       "/images/regions/sigiriya/1.jpg",
@@ -256,7 +256,7 @@ export const REGION_STORIES: Record<RegionStoryId, RegionStoryItem> = {
     name: "Nuwara Eliya Highlands",
     region: "Central Tea Highlands",
     tagline: "Mist-shrouded peaks and the Champagne of Ceylon Teas.",
-    videoUrl: "/videos/ceylon_tea.mp4",
+    videoUrl: "https://res.cloudinary.com/t3ktne8a/video/upload/v1796216433/ceylon_tea.mp4",
     thumbnail: "/images/gallery/heritage/Tea_plucker_1.jpg",
     galleryImages: [
       "/images/regions/highlands/1.jpg",
@@ -346,7 +346,7 @@ export const REGION_STORIES: Record<RegionStoryId, RegionStoryItem> = {
     name: "Sinharaja Rainforest",
     region: "Sabaragamuwa Wet-Zone",
     tagline: "Ancient Gondwana canopy and primeval endemic life.",
-    videoUrl: "/videos/sinharaja.mp4",
+    videoUrl: "https://res.cloudinary.com/t3ktne8a/video/upload/v1796216677/sinharaja_2.mp4",
     thumbnail: "/images/gallery/wildlife/Bird_2.jpg",
     galleryImages: [
       "/images/regions/sinharaja/1.jpg",
@@ -502,7 +502,7 @@ export const FEATURED_STORIES: StoryItem[] = [
     ],
     highlights: ["UNESCO Virgin Canopy", "Sri Lanka Blue Magpie", "Gondwana Flora", "Mixed Bird Flocks"],
     thumbnail: "/images/gallery/wildlife/Bird_2.jpg",
-    videoUrl: "/videos/sinharaja.mp4",
+    videoUrl: "https://res.cloudinary.com/t3ktne8a/video/upload/v1796216596/sinharaja_1.mp4",
     isVideoLocal: true,
     galleryImages: [
       "/images/regions/sinharaja/1.jpg",
@@ -540,7 +540,7 @@ export const FEATURED_STORIES: StoryItem[] = [
     ],
     highlights: ["High-Grown Ceylon Tea", "1867 James Taylor Legacy", "Two Leaves & A Bud", "Lion Logo Certified"],
     thumbnail: "/images/gallery/heritage/Tea_plucker_1.jpg",
-    videoUrl: "/videos/ceylon_tea.mp4",
+    videoUrl: "https://res.cloudinary.com/t3ktne8a/video/upload/v1796216433/ceylon_tea.mp4",
     isVideoLocal: true,
     galleryImages: [
       "/images/regions/highlands/1.jpg",
