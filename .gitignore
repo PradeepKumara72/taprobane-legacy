@@ -1,0 +1,12 @@
+﻿/node_modules
+/.pnp
+.pnp.js
+/.next/
+/out/
+.DS_Store
+*.pem
+.env*.local
+tsconfig.tsbuildinfo
+public/videos/sinharaja.mp4
+public/videos/video_1.mp4
+public/videos/video_2.mp4

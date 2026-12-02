@@ -1,0 +1,29 @@
+STORIES
+
+public/videos/sinharaja.mp4
+
+public/videos/ceylon_tea.mp4
+
+public/videos/ceylon_spices.mp4
+
+
+PIN 
+
+Jaffna: /videos/regions/jaffna.mp4
+
+Sigiriya: /videos/regions/sigiriya.mp4
+
+Trincomalee: /videos/regions/trincomalee.mp4
+
+Colombo: /videos/regions/colombo.mp4
+
+Yala: /videos/regions/yala.mp4
+
+
+BIRD
+
+public/images/bird.png   ...eylon Blue Magpie cutout
+
+කුරුල්ලාගේ හඬ (Chirping Sound)
+
+public/audio/bird_call.mp3
