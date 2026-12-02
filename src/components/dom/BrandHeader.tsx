@@ -35,7 +35,7 @@ export function BrandHeader() {
         {/* Logo Emblem */}
         <div className="relative w-7 h-7 sm:w-12 sm:h-12 flex-shrink-0 drop-shadow-[0_2px_8px_rgba(217,119,6,0.4)]">
           <Image
-            src="/images/logo.png"
+            src="/images/Logo.png"
             alt="Taprobane Legacy Logo"
             fill
             className="object-contain"
