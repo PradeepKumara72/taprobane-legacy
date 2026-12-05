@@ -124,7 +124,7 @@ export const SRI_LANKA_LOCATIONS: LocationSpot[] = [
   },
 ];
 
-const WHATSAPP_NUMBER = "94714846444";
+const FIVERR_PROFILE_URL = "https://www.fiverr.com/pradeep_kumara7";
 
 export function InteractiveMap() {
   const [activeSpot, setActiveSpot] = useState<LocationSpot | null>(null);
@@ -230,13 +230,6 @@ export function InteractiveMap() {
     if (tab === "gallery") {
       setVideoPlaying(false);
     }
-  };
-
-  const getWhatsAppInquiryUrl = (regionName: string) => {
-    const message = encodeURIComponent(
-      `Hello Pradeep! I explored "${regionName}" on Taprobane Legacy and would love to inquire about a private curated journey to Sri Lanka.`
-    );
-    return `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
   };
 
   const galleryList =
@@ -724,7 +717,7 @@ export function InteractiveMap() {
               </span>
             </div>
 
-            {/* Content Body (Stays unchanged when switching tabs) */}
+            {/* Content Body */}
             <div className="flex flex-col gap-5 p-5 sm:gap-6 sm:p-8">
               <header className="space-y-3">
                 <span className="inline-flex w-fit items-center rounded-full border border-amber-400/35 bg-amber-500/10 px-3 py-1 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-amber-300">
@@ -808,7 +801,7 @@ export function InteractiveMap() {
                   )}
               </section>
 
-              {/* Inbound Tourism Concierge Call-to-Action */}
+              {/* Inbound Tourism Concierge Call-to-Action (Fiverr-Safe) */}
               <section className="mt-2 rounded-2xl border border-amber-500/35 bg-gradient-to-br from-amber-950/35 via-black to-neutral-950 p-5 sm:p-6">
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                   <div className="space-y-1">
@@ -825,7 +818,7 @@ export function InteractiveMap() {
                   </div>
 
                   <a
-                    href={getWhatsAppInquiryUrl(selectedRegionStory.name)}
+                    href={FIVERR_PROFILE_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-600 px-5 py-3 font-mono text-xs font-bold uppercase tracking-wider text-black shadow-[0_8px_25px_rgba(245,158,11,0.35)] transition-all hover:brightness-110 active:scale-98"
